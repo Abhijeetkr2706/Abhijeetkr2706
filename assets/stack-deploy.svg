@@ -72,11 +72,6 @@
 <stop offset="1" stop-color="#4D9ABF"/>
 </radialGradient>
 </defs>
-</svg>
-
-        </g>
-        
-  
       <!-- Claymorphic pillowy sheen & inner shading -->
       <rect x="0" y="0" width="256" height="256" fill="url(#sheen_netlify)"/>
       <rect x="0" y="0" width="256" height="256" fill="url(#topglow_netlify)"/>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="12%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="55%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="16" y="12" width="808" height="176" rx="28" ry="28"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#cardShadow)">
+    <g clip-path="url(#cardClip)">
+      <rect x="16" y="12" width="808" height="176" fill="url(#bg)"/>
+      <rect x="16" y="12" width="808" height="176" fill="url(#glowGreen)"/>
+      <rect x="16" y="12" width="808" height="176" fill="url(#glowIndigo)"/>
+      <rect x="16" y="12" width="808" height="176" fill="url(#glowOrange)"/>
+
+      <!-- Subtle top glossy sheen -->
+      <rect x="52" y="20" width="320" height="16" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+
+      <!-- Claymorphic inner rim -->
+      <rect x="18" y="14" width="804" height="172" rx="26" ry="26" fill="none" stroke="url(#rim)" stroke-width="3"/>
+
+      <!-- Tri-color accent strip matching the 3 FIFA cards -->
+      <rect x="340" y="148" width="160" height="4" rx="2" fill="url(#accentBar)"/>
+    </g>
+  </g>
+
+  <!-- Content -->
+  <text x="420" y="88" text-anchor="middle" fill="url(#nameGrad)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6">Hey, I'm Abhijeet Kumar</text>
+  <text x="420" y="124" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" letter-spacing="0.3">Full-Stack Developer  ·  Building Things for the Web</text>
+  <text x="420" y="172" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4">REACT  •  NODE.JS  •  EXPRESS  •  MONGODB  •  INDIA</text>
+</svg>

@@ -1,14 +1,33 @@
-# 👋 Hey, I'm Abhijeet Kumar
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Hey, I'm Abhijeet Kumar — Full-Stack Developer"/>
+</p>
 
-### Full-Stack Developer | Building Things for the Web
+<p align="center">
+  Turning ideas into functional, scalable, and visually engaging web applications.
+</p>
 
-I'm a Full-Stack Web Developer from India who enjoys turning ideas into functional, scalable and visually engaging applications.
-
-- 🚀 **Building:** Full-stack applications and modern web experiences.
-- 🧠 **Currently learning:** Advanced JavaScript, DSA and system design fundamentals.
-- 💻 **Working with:** React, Node.js, Express and MongoDB.
-- 🎯 **Interests:** Web Development, UI Engineering and Cloud Technologies.
-- 🎮 **Outside coding:** Gaming and exploring new technologies.
+<table align="center">
+<tr>
+<td>🚀 <b>Building</b></td>
+<td>Full-stack applications and modern web experiences</td>
+</tr>
+<tr>
+<td>🧠 <b>Learning</b></td>
+<td>Advanced JavaScript, DSA, and system design fundamentals</td>
+</tr>
+<tr>
+<td>💻 <b>Stack</b></td>
+<td>React, Node.js, Express, and MongoDB</td>
+</tr>
+<tr>
+<td>🎯 <b>Interests</b></td>
+<td>Web Development, UI Engineering, and Cloud Technologies</td>
+</tr>
+<tr>
+<td>🎮 <b>Offline</b></td>
+<td>Gaming and exploring new technologies</td>
+</tr>
+</table>
 
 ---
 
