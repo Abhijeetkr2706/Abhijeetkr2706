@@ -8,11 +8,13 @@ Turning ideas into functional, scalable, and visually engaging web applications.
 
 </div>
 
-- **Building** — Full-stack applications and modern web experiences
-- **Learning** — Advanced JavaScript, DSA, and system design fundamentals
-- **Stack** — React, Node.js, Express, and MongoDB
-- **Interests** — Web Development, UI Engineering, and Cloud Technologies
-- **Offline** — Gaming and exploring new technologies
+<p>
+<img src="./assets/icon-building.svg" width="24" height="24" align="absmiddle" alt="Building"/>&nbsp; <b>Building</b> — Full-stack applications and modern web experiences<br/>
+<img src="./assets/icon-learning.svg" width="24" height="24" align="absmiddle" alt="Learning"/>&nbsp; <b>Learning</b> — Advanced JavaScript, DSA, and system design fundamentals<br/>
+<img src="./assets/icon-stack.svg" width="24" height="24" align="absmiddle" alt="Stack"/>&nbsp; <b>Stack</b> — React, Node.js, Express, and MongoDB<br/>
+<img src="./assets/icon-interests.svg" width="24" height="24" align="absmiddle" alt="Interests"/>&nbsp; <b>Interests</b> — Web Development, UI Engineering, and Cloud Technologies<br/>
+<img src="./assets/icon-offline.svg" width="24" height="24" align="absmiddle" alt="Offline"/>&nbsp; <b>Offline</b> — Gaming and exploring new technologies
+</p>
 
 ---
 

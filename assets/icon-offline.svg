@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7E22CE"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="165%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#A855F7" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#sh)">
+    <rect x="4" y="3" width="28" height="28" rx="9" fill="url(#bg)"/>
+    <rect x="5" y="4" width="26" height="26" rx="8" fill="none" stroke="url(#rim)" stroke-width="2"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" fill-opacity="0.93" d="M13.5 13.2h9a4.6 4.6 0 0 1 4.5 3.8l.7 3.8a2.6 2.6 0 0 1-4.5 2.2l-1.9-2H14.7l-1.9 2a2.6 2.6 0 0 1-4.5-2.2l.7-3.8a4.6 4.6 0 0 1 4.5-3.8z"/><path d="M13.2 16v3.2M11.6 17.6h3.2" stroke="#7E22CE" stroke-width="1.8"/><circle cx="21.4" cy="16.8" r="0.95" fill="#7E22CE"/><circle cx="23.2" cy="18.3" r="0.95" fill="#7E22CE"/></g>
+  </g>
+</svg>
