@@ -22,7 +22,7 @@ I'm a Full-Stack Web Developer from India who enjoys turning ideas into function
 <tr>
 <td align="center" width="33%">
 <a href="https://github.com/Abhijeetkr2706/IssueScout1">
-<img src="./assets/issuescout.png" width="100%" alt="IssueScout Project Card"/>
+<img src="./assets/issuescout.svg" width="100%" alt="IssueScout Project Card"/>
 </a>
 <b>IssueScout</b>
 <br/>
@@ -30,7 +30,7 @@ I'm a Full-Stack Web Developer from India who enjoys turning ideas into function
 </td>
 <td align="center" width="33%">
 <a href="YOUR_EVALIFY_REPOSITORY_URL">
-<img src="./assets/evalify.png" width="100%" alt="Evalify Project Card"/>
+<img src="./assets/evalify.svg" width="100%" alt="Evalify Project Card"/>
 </a>
 <b>Evalify</b>
 <br/>
@@ -38,7 +38,7 @@ I'm a Full-Stack Web Developer from India who enjoys turning ideas into function
 </td>
 <td align="center" width="33%">
 <a href="YOUR_FOOD_ORDER_REPOSITORY_URL">
-<img src="./assets/food-order.png" width="100%" alt="Food Order Project Card"/>
+<img src="./assets/food-order.svg" width="100%" alt="Food Order Project Card"/>
 </a>
 <b>Food Order</b>
 <br/>
