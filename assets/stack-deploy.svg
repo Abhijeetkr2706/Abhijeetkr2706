@@ -4,46 +4,42 @@
       <rect x="0" y="0" width="256" height="256" rx="64" ry="64"/>
     </clipPath>
     <filter id="shadow_vercel" x="-35%" y="-35%" width="170%" height="180%">
-      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
-      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#E5E7EB" flood-opacity="0.28"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#E5E7EB" flood-opacity="0.30"/>
     </filter>
-    <linearGradient id="sheen_vercel" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
-      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="68%" stop-color="#000000" stop-opacity="0.00"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
-    </linearGradient>
+    <!-- Edge-only claymorphic bevel: NO milky wash over the icon center -->
     <linearGradient id="rim_vercel" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.40"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.48"/>
     </linearGradient>
-    <radialGradient id="topglow_vercel" cx="28%" cy="18%" r="60%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="edgeShade_vercel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="16%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.32"/>
+    </linearGradient>
     <clipPath id="clip_netlify">
       <rect x="0" y="0" width="256" height="256" rx="64" ry="64"/>
     </clipPath>
     <filter id="shadow_netlify" x="-35%" y="-35%" width="170%" height="180%">
-      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
-      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#00C7B7" flood-opacity="0.28"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#00C7B7" flood-opacity="0.30"/>
     </filter>
-    <linearGradient id="sheen_netlify" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
-      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="68%" stop-color="#000000" stop-opacity="0.00"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
-    </linearGradient>
+    <!-- Edge-only claymorphic bevel: NO milky wash over the icon center -->
     <linearGradient id="rim_netlify" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.40"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.48"/>
     </linearGradient>
-    <radialGradient id="topglow_netlify" cx="28%" cy="18%" r="60%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="edgeShade_netlify" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="16%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.32"/>
+    </linearGradient>
   </defs>
   <g filter="url(#shadow_vercel)">
     <g transform="translate(14, 12) scale(0.289062)" clip-path="url(#clip_vercel)">
@@ -51,13 +47,8 @@
 <rect width="256" height="256" rx="60" fill="#242938"/>
 <path d="M128 34L223 198.853H33L128 34Z" fill="white"/>
 
-      <!-- Claymorphic pillowy sheen & inner shading -->
-      <rect x="0" y="0" width="256" height="256" fill="url(#sheen_vercel)"/>
-      <rect x="0" y="0" width="256" height="256" fill="url(#topglow_vercel)"/>
-      <!-- Soft inner molded bevel -->
-      <rect x="7" y="7" width="242" height="242" rx="57" ry="57" fill="none" stroke="url(#rim_vercel)" stroke-width="14"/>
-      <!-- Glossy top highlight pill -->
-      <rect x="46" y="18" width="108" height="20" rx="10" fill="#ffffff" fill-opacity="0.18"/>
+      <rect x="0" y="0" width="256" height="256" fill="url(#edgeShade_vercel)"/>
+      <rect x="6" y="6" width="244" height="244" rx="58" ry="58" fill="none" stroke="url(#rim_vercel)" stroke-width="12"/>
     </g>
   </g>
   <text x="51.0" y="105" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2">Vercel</text>
@@ -72,13 +63,9 @@
 <stop offset="1" stop-color="#4D9ABF"/>
 </radialGradient>
 </defs>
-      <!-- Claymorphic pillowy sheen & inner shading -->
-      <rect x="0" y="0" width="256" height="256" fill="url(#sheen_netlify)"/>
-      <rect x="0" y="0" width="256" height="256" fill="url(#topglow_netlify)"/>
-      <!-- Soft inner molded bevel -->
-      <rect x="7" y="7" width="242" height="242" rx="57" ry="57" fill="none" stroke="url(#rim_netlify)" stroke-width="14"/>
-      <!-- Glossy top highlight pill -->
-      <rect x="46" y="18" width="108" height="20" rx="10" fill="#ffffff" fill-opacity="0.18"/>
+
+      <rect x="0" y="0" width="256" height="256" fill="url(#edgeShade_netlify)"/>
+      <rect x="6" y="6" width="244" height="244" rx="58" ry="58" fill="none" stroke="url(#rim_netlify)" stroke-width="12"/>
     </g>
   </g>
   <text x="145.0" y="105" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2">Netlify</text>

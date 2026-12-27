@@ -1,33 +1,18 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Hey, I'm Abhijeet Kumar — Full-Stack Developer"/>
-</p>
+<div align="center">
 
-<p align="center">
-  Turning ideas into functional, scalable, and visually engaging web applications.
-</p>
+# Hey, I'm Abhijeet Kumar
 
-<table align="center">
-<tr>
-<td>🚀 <b>Building</b></td>
-<td>Full-stack applications and modern web experiences</td>
-</tr>
-<tr>
-<td>🧠 <b>Learning</b></td>
-<td>Advanced JavaScript, DSA, and system design fundamentals</td>
-</tr>
-<tr>
-<td>💻 <b>Stack</b></td>
-<td>React, Node.js, Express, and MongoDB</td>
-</tr>
-<tr>
-<td>🎯 <b>Interests</b></td>
-<td>Web Development, UI Engineering, and Cloud Technologies</td>
-</tr>
-<tr>
-<td>🎮 <b>Offline</b></td>
-<td>Gaming and exploring new technologies</td>
-</tr>
-</table>
+**Full-Stack Developer · Building Things for the Web**
+
+Turning ideas into functional, scalable, and visually engaging web applications.
+
+</div>
+
+- **Building** — Full-stack applications and modern web experiences
+- **Learning** — Advanced JavaScript, DSA, and system design fundamentals
+- **Stack** — React, Node.js, Express, and MongoDB
+- **Interests** — Web Development, UI Engineering, and Cloud Technologies
+- **Offline** — Gaming and exploring new technologies
 
 ---
 
@@ -91,9 +76,9 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/abhijeet-kumar-4033b1291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTRjMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdoLTMuNTU0VjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-<a href="https://x.com/abhijeetkr27"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>&nbsp;
-<a href="mailto:abhijeetkr2527@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/abhijeet-kumar-4033b1291"><img src="./assets/connect-linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://x.com/abhijeetkr27"><img src="./assets/connect-x.svg" alt="X"/></a>
+<a href="mailto:abhijeetkr2527@gmail.com"><img src="./assets/connect-email.svg" alt="Email"/></a>
 </p>
 
 ---
